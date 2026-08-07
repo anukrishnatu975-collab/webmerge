@@ -6,147 +6,216 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>TravelEase - Travel Website</title>
+<title>TravelEase - Travel Website</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
 
 
-    <style>
-        /* Body */
+<style>
 
-        body {
-            background: #f8f9fa;
-            font-family: Arial, sans-serif;
-        }
+/* Body */
 
-
-
-        /* Navbar */
-
-        .navbar-brand {
-            font-size: 24px;
-            font-weight: bold;
-        }
+body{
+    background:#f8f9fa;
+    font-family:Arial, sans-serif;
+}
 
 
 
-        /* Hero Section */
+/* Navbar */
 
-        .hero {
+.navbar-brand{
+    font-size:24px;
+    font-weight:bold;
+}
 
-            background: linear-gradient(to right, #11998e, #38ef7d);
-            color: white;
-            padding: 120px 20px;
+
+
+/* Hero Section */
+
+.hero{
+
+    background:linear-gradient(to right,#11998e,#38ef7d);
+    color:white;
+    padding:120px 20px;
+    text-align:center;
+
+}
+
+
+.hero h1{
+
+    font-size:60px;
+    font-weight:bold;
+
+}
+
+
+
+
+/* Common Section */
+
+.section-title{
+
+    text-align:center;
+    margin-bottom:40px;
+    font-weight:bold;
+
+}
+
+
+
+
+/* Cards */
+
+
+.travel-card{
+
+    transition:0.3s;
+
+}
+
+
+.travel-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+
+.travel-card img{
+
+    height:250px;
+    object-fit:cover;
+
+}
+
+
+
+
+/* Packages */
+
+.package{
+
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+
+}
+
+
+
+
+/* Gallery */
+
+.gallery img{
+
+    width:100%;
+    height:220px;
+    object-fit:cover;
+
+}
+
+
+
+
+/* Testimonials */
+
+
+.review{
+
+    background:white;
+    padding:25px;
+    border-radius:10px;
+
+}
+
+
+
+
+/* Footer */
+
+
+footer{
+
+    background:#212529;
+    color:white;
+    padding:25px;
+    text-align:center;
+
+}
+
+        .package-header {
+
+            padding: 80px 20px;
             text-align: center;
 
         }
 
 
-        .hero h1 {
+        .package-header h1 {
 
-            font-size: 60px;
+            font-size: 50px;
             font-weight: bold;
-
-        }
-
-
-
-
-        /* Common Section */
-
-        .section-title {
-
-            text-align: center;
-            margin-bottom: 40px;
-            font-weight: bold;
-
-        }
-
-
-
-
-        /* Cards */
-
-
-        .travel-card {
+  .package-card {
 
             transition: 0.3s;
+            border: none;
+            border-radius: 15px;
 
         }
 
 
-        .travel-card:hover {
+        .package-card:hover {
 
             transform: translateY(-10px);
-
-            box-shadow: 0 10px 20px rgba(0, 0, 0, .2);
-
-        }
-
-
-        .travel-card img {
-
-            height: 250px;
-            object-fit: cover;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 
         }
 
 
+        .price {
 
-
-        /* Packages */
-
-        .package {
-
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            text-align: center;
+            font-size: 35px;
+            font-weight: bold;
+            color: #0d6efd;
 
         }
 
 
 
+        .feature-list {
 
-        /* Gallery */
-
-        .gallery img {
-
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
+            list-style: none;
+            padding: 0;
 
         }
 
 
+        .feature-list li {
 
-
-        /* Testimonials */
-
-
-        .review {
-
-            background: white;
-            padding: 25px;
-            border-radius: 10px;
+            margin: 10px 0;
 
         }
 
-
-
-
-        /* Footer */
 
 
         footer {
 
             background: #212529;
             color: white;
-            padding: 25px;
             text-align: center;
+            padding: 20px;
+            margin-top: 50px;
 
         }
-    </style>
+
+
+</style>
+
 
 </head>
 
@@ -156,10 +225,10 @@
 
 
 
-    <!-- Navbar -->
+<!-- Navbar -->
 
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
 
         <div class="container">
 
@@ -169,39 +238,40 @@
             </a>
 
 
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
 
                 <span class="navbar-toggler-icon"></span>
 
-            </button>
+</button>
 
 
-            <div class="collapse navbar-collapse" id="menu">
+<div class="collapse navbar-collapse" id="menu">
 
 
                 <ul class="navbar-nav ms-auto">
 
 
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#">
-                            Home
-                        </a>
-                    </li>
+<li class="nav-item">
+<a class="nav-link active" href="#">
+Home
+</a>
+</li>
 
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#destination">
-                            Destinations
-                        </a>
-                    </li>
+<li class="nav-item">
+<a class="nav-link" href="#destination">
+Destinations
+</a>
+</li>
 
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#package">
-                            Packages
-                        </a>
-                    </li>
-
+<li class="nav-item">
+<a class="nav-link" href="#package">
+Packages
+</a>
+</li>
 
 
                     <li class="nav-item">
@@ -219,31 +289,31 @@
 
         </div>
 
-    </nav>
+</nav>
 
 
 
 
 
-    <!-- Hero -->
+<!-- Hero -->
 
 
-    <section class="hero">
+<section class="hero">
 
 
-        <h1>
-            Explore The World
-        </h1>
+<h1>
+Explore The World
+</h1>
 
 
-        <p class="lead">
-            Travel, Discover and Create Beautiful Memories
-        </p>
+<p class="lead">
+Travel, Discover and Create Beautiful Memories
+</p>
 
 
-        <button class="btn btn-warning btn-lg">
-            Book Now
-        </button>
+<button class="btn btn-warning btn-lg">
+Book Now
+</button>
 
 
     </section>
@@ -253,110 +323,133 @@
 
 
 
-    <!-- Destinations -->
+<!-- Destinations -->
 
 
-    <section id="destination" class="container py-5">
+<section id="destination" class="container py-5">
 
 
-        <h2 class="section-title">
-            Popular Destinations
-        </h2>
+<h2 class="section-title">
+Popular Destinations
+</h2>
+
 
 
         <div class="row g-4">
 
 
 
-            <div class="col-md-4">
-
-                <div class="card travel-card">
-
-                    <img src="https://images.unsplash.com/photo-1548013146-72479768bada" class="card-img-top">
 
 
-                    <div class="card-body">
-
-                        <h5>
-                            India - Taj Mahal
-                        </h5>
-
-                        <p>
-                            Explore history and culture of India.
-                        </p>
-
-
-                        <button class="btn btn-success">
-                            View
-                        </button>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
+            <!-- Basic Package -->
 
 
             <div class="col-md-4">
 
-                <div class="card travel-card">
+<div class="card travel-card">
 
-                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" class="card-img-top">
-
-
-                    <div class="card-body">
-
-                        <h5>
-                            Paris
-                        </h5>
-
-                        <p>
-                            Enjoy beautiful places and landmarks.
-                        </p>
+<img src="https://images.unsplash.com/photo-1548013146-72479768bada"
+class="card-img-top">
 
 
-                        <button class="btn btn-success">
-                            View
-                        </button>
+<div class="card-body">
 
-                    </div>
+<h5>
+India - Taj Mahal 
+</h5>
 
-                </div>
+<p>
+Explore history and culture of India.
+</p>
 
-            </div>
+
+<button class="btn btn-success">
+View
+</button>
+
+</div>
+
+</div>
+
+</div>
 
 
+
+
+
+
+
+            <!-- Premium Package -->
 
 
             <div class="col-md-4">
 
-                <div class="card travel-card">
+<div class="card travel-card">
 
-                    <img src="https://images.unsplash.com/photo-1528181304800-259b08848526" class="card-img-top">
-
-
-                    <div class="card-body">
-
-                        <h5>
-                            Thailand
-                        </h5>
-
-                        <p>
-                            Experience beaches and adventures.
-                        </p>
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+class="card-img-top">
 
 
-                        <button class="btn btn-success">
-                            View
-                        </button>
+<div class="card-body">
 
-                    </div>
+<h5>
+Paris
+</h5>
 
-                </div>
+<p>
+Enjoy beautiful places and landmarks.
+</p>
 
-            </div>
+
+<button class="btn btn-success">
+View
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+            <!-- Family Package -->
+
+
+            <div class="col-md-4">
+
+<div class="card travel-card">
+
+<img src="https://images.unsplash.com/photo-1528181304800-259b08848526"
+class="card-img-top">
+
+
+<div class="card-body">
+
+<h5>
+Thailand
+</h5>
+
+<p>
+Experience beaches and adventures.
+</p>
+
+
+<button class="btn btn-success">
+View
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
 
 
 
@@ -370,65 +463,308 @@
 
 
 
-    <!-- Experience Section -->
+<!-- Experience Section -->
+
+
+<section class="container py-5">
+
+
+<h2 class="section-title">
+Amazing Experiences
+</h2>
+
+
+<div class="row g-4">
+
+
+<div class="col-md-4">
+
+<div class="card travel-card">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b">
+
+
+<div class="card-body">
+
+<h5>
+Mountain Adventure
+</h5>
+
+<p>
+Trekking and hiking experiences.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+<div class="col-md-4">
+
+<div class="card travel-card">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+
+
+<div class="card-body">
+
+<h5>
+Beach Holiday
+</h5>
+
+<p>
+Relax and enjoy peaceful beaches.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+<div class="col-md-4">
+
+<div class="card travel-card">
+
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+
+
+<div class="card-body">
+
+<h5>
+Camping
+</h5>
+
+<p>
+Enjoy nature and outdoor activities.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+</section><section class="package-header">
+
+
+        <h1>
+            Our Tour Packages
+        </h1>
+
+
+        <p class="lead">
+            Choose the perfect travel package for your dream vacation
+        </p>
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- Packages Section -->
 
 
     <section class="container py-5">
 
 
-        <h2 class="section-title">
-            Amazing Experiences
+        <h2 class="text-center mb-5">
+            Travel Plans
         </h2>
+
 
 
         <div class="row g-4">
 
 
-            <div class="col-md-4">
-
-                <div class="card travel-card">
-
-                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b">
 
 
-                    <div class="card-body">
 
-                        <h5>
-                            Mountain Adventure
-                        </h5>
+            <!-- Basic Package -->
 
-                        <p>
-                            Trekking and hiking experiences.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
 
             <div class="col-md-4">
 
-                <div class="card travel-card">
 
-                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+                <div class="card package-card shadow">
 
 
-                    <div class="card-body">
+                    <div class="card-body text-center">
 
-                        <h5>
-                            Camping
-                        </h5>
 
-                        <p>
-                            Enjoy nature and outdoor activities.
+                        <h3>
+                            Basic Package
+                        </h3>
+
+
+                        <p class="price">
+                            ₹20,000
                         </p>
+
+
+                        <ul class="feature-list">
+
+
+                            <li>✔ 4 Days / 3 Nights</li>
+
+                            <li>✔ Hotel Accommodation</li>
+
+                            <li>✔ Local Sightseeing</li>
+
+                            <li>✔ Travel Support</li>
+
+
+                        </ul>
+
+
+
+                        <button class="btn btn-success">
+                            Book Now
+                        </button>
+
+
 
                     </div>
 
+
                 </div>
 
+
             </div>
+
+
+
+
+
+
+
+            <!-- Premium Package -->
+
+
+            <div class="col-md-4">
+
+
+                <div class="card package-card shadow">
+
+
+                    <div class="card-body text-center">
+
+
+                        <h3>
+                            Premium Package
+                        </h3>
+
+
+                        <p class="price">
+                            ₹30,000
+                        </p>
+
+
+                        <ul class="feature-list">
+
+
+                            <li>✔ 5 Days / 4 Nights</li>
+
+                            <li>✔ Luxury Hotel Stay</li>
+
+                            <li>✔ Food Included</li>
+
+                            <li>✔ Private Transport</li>
+
+
+                        </ul>
+
+
+
+                        <button class="btn btn-success">
+                            Book Now
+                        </button>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Family Package -->
+
+
+            <div class="col-md-4">
+
+
+                <div class="card package-card shadow">
+
+
+                    <div class="card-body text-center">
+
+
+                        <h3>
+                            Family Package
+                        </h3>
+
+
+                        <p class="price">
+                            ₹50,000
+                        </p>
+
+
+                        <ul class="feature-list">
+
+
+                            <li>✔ 7 Days / 6 Nights</li>
+
+                            <li>✔ Family Resort</li>
+
+                            <li>✔ Complete Tour Guide</li>
+
+                            <li>✔ All Meals Included</li>
+
+
+                        </ul>
+
+
+
+                        <button class="btn btn-success">
+                            Book Now
+                        </button>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
 
 
         </div>
@@ -436,6 +772,64 @@
 
     </section>
 
-</body>
 
+
+
+
+
+    <section id="contact" class="container py-5">
+
+
+        <h2 class="section-title">
+            Contact Us
+        </h2>
+
+
+        <form>
+
+
+            <input class="form-control mb-3" placeholder="Name">
+
+
+            <input class="form-control mb-3" placeholder="Email">
+
+
+            <textarea class="form-control mb-3" placeholder="Message"></textarea>
+
+
+            <button class="btn btn-success">
+                Send
+            </button>
+
+
+        </form>
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+    <!-- Footer -->
+
+
+    <footer>
+
+
+        <p>
+            © 2026 TravelEase. All Rights Reserved.
+        </p>
+
+
+    </footer>
+</body>
 </html>
+
+
+
+
